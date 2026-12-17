@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All work · Workspace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-tab="now">
+  <header>
+    <div><h1>All work</h1><p id="today"></p></div>
+    <button id="theme">Light / dark</button>
+  </header>
+  <div id="headline"></div>
+  <details id="filters">
+    <summary>Search and filters</summary>
+    <div>
+      <input name="q" type="search" placeholder="Search title, ID, client" aria-label="Search">
+      <select name="client" aria-label="Client"></select>
+      <select name="brand" aria-label="Brand"></select>
+      <select name="owner" aria-label="Owner"></select>
+      <select name="status" aria-label="Status"></select>
+      <select name="priority" aria-label="Priority"></select>
+      <select name="type" aria-label="Type"></select>
+      <button data-clear>Clear</button>
+    </div>
+  </details>
+  <nav class="tabs">
+    <button data-tab="now" aria-pressed="true">Now</button>
+    <button data-tab="next" aria-pressed="false">Next</button>
+    <button data-tab="team" aria-pressed="false">Team</button>
+  </nav>
+  <main>
+    <section id="now"><p class="empty">Loading…</p></section>
+    <section id="next"></section>
+    <aside id="team"></aside>
+  </main>
+  <footer>Preview: <a href="?">Normal</a> <a href="?state=empty">Empty</a> <a href="?state=overload">5x load</a></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
