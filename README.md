@@ -4,6 +4,11 @@
 
 A redesigned production management dashboard that helps managers identify overdue, blocked and upcoming work without manually scanning dozens of similar-looking tasks.
 
+## Deployment
+
+[ https://all-work-dashboard.vercel.app ]
+
+
 ## The three questions
 
 1. What needs my attention right now?
